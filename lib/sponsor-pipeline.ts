@@ -41,6 +41,28 @@ function duration(startedAt: number) {
   return Math.max(0, Math.round(now() - startedAt));
 }
 
+function providerErrorDetails(error: unknown) {
+  if (!(error instanceof Error)) {
+    return { message: "unknown_provider_error" };
+  }
+
+  const apiError = error as Error & {
+    status?: number;
+    code?: string;
+    param?: string;
+    type?: string;
+  };
+
+  return {
+    name: apiError.name,
+    message: apiError.message,
+    status: apiError.status,
+    code: apiError.code,
+    param: apiError.param,
+    type: apiError.type,
+  };
+}
+
 function withTimeout<T>(promise: Promise<T>, timeoutMs: number): Promise<T> {
   return new Promise((resolve, reject) => {
     const timer = setTimeout(() => reject(new Error("provider_timeout")), timeoutMs);
@@ -130,6 +152,7 @@ export async function runSponsorPipeline(
       openAiStarted,
     );
   } catch (error) {
+    console.error("[openai_read] image extraction failed", providerErrorDetails(error));
     const failed = stageRunSchema.parse({
       stage: "openai_read",
       provider: PROVIDERS.openai_read,

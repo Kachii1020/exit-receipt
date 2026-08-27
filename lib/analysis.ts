@@ -600,7 +600,6 @@ export const extractionJsonSchema = {
                 {
                   type: "array",
                   maxItems: 7,
-                  uniqueItems: true,
                   items: { type: "integer", minimum: 1, maximum: 7 },
                 },
                 { type: "null" },
