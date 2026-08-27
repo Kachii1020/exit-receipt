@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.vercel/
+coverage/
+.env*
+!.env.example
+npm-debug.log*
+*.tsbuildinfo
+.vercel
+.playwright-cli/
+.lazyweb/
+.DS_Store

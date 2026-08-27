@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1280" viewBox="0 0 760 1280" role="img" aria-labelledby="title desc">
+  <title id="title">Fictional Japanese recurring purchase checkout</title>
+  <desc id="desc">A cosmetic checkout advertising 980 yen while requiring four deliveries and phone cancellation.</desc>
+  <rect width="760" height="1280" fill="#fffdf8"/>
+  <rect width="760" height="92" fill="#214c3b"/>
+  <text x="42" y="58" fill="#fffdf8" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="30" font-weight="700" letter-spacing="4">URUOI LAB</text>
+  <text x="42" y="144" fill="#214c3b" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="18" font-weight="700">ご注文内容の最終確認</text>
+  <line x1="42" x2="718" y1="170" y2="170" stroke="#214c3b" stroke-width="2"/>
+
+  <rect x="42" y="210" width="210" height="250" fill="#e8dfce"/>
+  <circle cx="147" cy="306" r="66" fill="#f7f2e9"/>
+  <rect x="113" y="274" width="68" height="132" rx="8" fill="#fff" stroke="#214c3b" stroke-width="3"/>
+  <rect x="123" y="292" width="48" height="38" fill="#214c3b"/>
+  <text x="147" y="316" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" font-weight="700">URUOI</text>
+  <text x="286" y="248" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="18">潤い美容クリーム</text>
+  <text x="286" y="282" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="16">うるおい実感コース</text>
+  <rect x="286" y="316" width="238" height="36" fill="#e23d28"/>
+  <text x="405" y="341" text-anchor="middle" fill="#fff" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="18" font-weight="700">初回 83% OFF</text>
+  <text x="286" y="400" fill="#e23d28" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="30" font-weight="700">初回限定</text>
+  <text x="444" y="404" fill="#e23d28" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="58" font-weight="800">980</text>
+  <text x="620" y="404" fill="#e23d28" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="20" font-weight="700">円</text>
+  <text x="286" y="438" fill="#655f56" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="14">（税込・送料無料）</text>
+
+  <rect x="42" y="512" width="676" height="238" fill="#f3efe6" stroke="#bdb6a7"/>
+  <text x="68" y="552" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="17" font-weight="700">お支払い内容</text>
+  <line x1="68" x2="692" y1="572" y2="572" stroke="#bdb6a7"/>
+  <text x="68" y="612" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="16">初回お届け分</text>
+  <text x="692" y="612" text-anchor="end" fill="#171613" font-family="Arial, monospace" font-size="18" font-weight="700">980円</text>
+  <text x="68" y="664" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="16">2回目以降</text>
+  <text x="692" y="664" text-anchor="end" fill="#171613" font-family="Arial, monospace" font-size="18" font-weight="700">5,880円（税込）</text>
+  <text x="68" y="716" fill="#655f56" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="14">30日ごとに商品をお届けします</text>
+
+  <rect x="42" y="790" width="676" height="242" fill="#fff" stroke="#171613" stroke-width="2"/>
+  <rect x="42" y="790" width="676" height="45" fill="#d99a24"/>
+  <text x="66" y="820" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="17" font-weight="700">定期購入に関する重要事項</text>
+  <text x="66" y="876" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="17" font-weight="700">本商品は4回の受け取りをお約束いただく</text>
+  <text x="66" y="907" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="17" font-weight="700">定期コースです。</text>
+  <text x="66" y="944" fill="#2f684d" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="15" font-weight="700">次回発送予定日：2026年9月29日</text>
+  <text x="66" y="978" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="15">解約は次回発送予定日の10日前までに</text>
+  <text x="66" y="1007" fill="#171613" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="15">お電話ください。受付時間 平日10:00〜17:00</text>
+
+  <rect x="42" y="1076" width="676" height="84" fill="#e23d28"/>
+  <text x="380" y="1128" text-anchor="middle" fill="#fff" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="22" font-weight="700">注文を確定する</text>
+  <text x="380" y="1206" text-anchor="middle" fill="#655f56" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="13">注文確定前に内容をご確認ください</text>
+</svg>

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "rohto-delivery-7d",
+    "merchant": "Rohto Pharmaceutical",
+    "sourceUrl": "https://www.shop.rohto.co.jp/guide/subscription.html",
+    "originalJapanese": "次回お届け予定日の7日前まで",
+    "normalizedRule": "next delivery minus 7 calendar days",
+    "tags": ["next_delivery", "calendar_days"]
+  },
+  {
+    "id": "rohto-phone-hours",
+    "merchant": "Rohto Pharmaceutical",
+    "sourceUrl": "https://www.shop.rohto.co.jp/guide/subscription.html",
+    "originalJapanese": "お電話での受付時間は月曜～土曜9:00～21:00、日曜・祝日9:00～18:00",
+    "normalizedRule": "phone channel with weekday-specific closing hours",
+    "tags": ["phone", "hours"]
+  },
+  {
+    "id": "ajinomoto-delivery-7d",
+    "merchant": "Ajinomoto Direct",
+    "sourceUrl": "https://direct.ajinomoto.co.jp/sp/faq/detail/?faq_id=regular02&faq_seq=15810",
+    "originalJapanese": "次回お届け予定日の7日前までにお手続きください",
+    "normalizedRule": "next delivery minus 7 calendar days",
+    "tags": ["next_delivery", "calendar_days"]
+  },
+  {
+    "id": "est-confirmation-1d",
+    "merchant": "est",
+    "sourceUrl": "https://onlineshop.est-online.com/ja/lp/onlineshop_faq",
+    "originalJapanese": "次回注文確定日の前日まで",
+    "normalizedRule": "next order confirmation minus 1 calendar day",
+    "tags": ["next_order_confirmation", "calendar_days"]
+  },
+  {
+    "id": "lohaco-delivery-11d",
+    "merchant": "LOHACO",
+    "sourceUrl": "https://lohaco.yahoo.co.jp/help/subscription/",
+    "originalJapanese": "お届け予定日の11日前まで",
+    "normalizedRule": "next delivery minus 11 calendar days",
+    "tags": ["next_delivery", "calendar_days"]
+  },
+  {
+    "id": "hauschka-arrival-10bd",
+    "merchant": "Dr. Hauschka Japan",
+    "sourceUrl": "https://www.drhauschka.jp/teikibin/",
+    "originalJapanese": "商品到着予定日の10営業日前までにご連絡ください",
+    "normalizedRule": "product arrival minus 10 merchant business days",
+    "tags": ["product_arrival", "business_days"]
+  },
+  {
+    "id": "dankatsu-shipment-roll",
+    "merchant": "DANKATSU",
+    "sourceUrl": "https://dankatsu-official.jp/info/law_info",
+    "originalJapanese": "次回発送予定日の7日前（該当日が土日祝日の場合は前営業日）まで",
+    "normalizedRule": "next shipment minus 7 calendar days with explicit previous-business-day roll",
+    "tags": ["next_shipment", "calendar_days", "previous_business_day"]
+  },
+  {
+    "id": "miranest-delivery-10d",
+    "merchant": "MIRANEST",
+    "sourceUrl": "https://www.miranest.jp/repeat_guide/",
+    "originalJapanese": "次回お届け予定日の10日前までにお電話ください",
+    "normalizedRule": "next delivery minus 10 calendar days via phone",
+    "tags": ["next_delivery", "calendar_days", "phone"]
+  },
+  {
+    "id": "japanpost-preparation",
+    "merchant": "Japan Post Shop",
+    "sourceUrl": "https://www.shop.post.japanpost.jp/shop/pages/teiki.aspx",
+    "originalJapanese": "発送準備に入った商品はキャンセルできません",
+    "normalizedRule": "dynamic state before shipment preparation; no exact calendar deadline",
+    "tags": ["dynamic_state", "shipment_preparation"]
+  },
+  {
+    "id": "shiseido-preparation",
+    "merchant": "Shiseido",
+    "sourceUrl": "https://faq.wp.shiseido.co.jp/faq/show/32731",
+    "originalJapanese": "キャンセルボタンが表示されている間のみキャンセルできます",
+    "normalizedRule": "dynamic UI state while the cancellation button remains available",
+    "tags": ["dynamic_state", "cancellation_button"]
+  }
+]

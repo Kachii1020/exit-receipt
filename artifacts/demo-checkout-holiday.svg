@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1280" viewBox="0 0 760 1280" role="img" aria-labelledby="title desc">
+  <title id="title">Japanese subscription checkout with a previous-business-day cancellation rule</title>
+  <desc id="desc">A fictional daily care checkout showing recurring prices, four required deliveries, a next shipment date, and a phone-only cancellation rule that rolls holidays to the previous business day.</desc>
+  <rect width="760" height="1280" fill="#fbfaf6"/>
+  <rect width="760" height="96" fill="#172d4d"/>
+  <text x="42" y="61" fill="#fff" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="28" font-weight="800" letter-spacing="3">KINUHA DAILY</text>
+  <text x="42" y="146" fill="#172d4d" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="19" font-weight="800">定期便 お申込み内容の最終確認</text>
+  <line x1="42" x2="718" y1="174" y2="174" stroke="#172d4d" stroke-width="2"/>
+
+  <rect x="42" y="208" width="218" height="260" fill="#dce6ed"/>
+  <circle cx="151" cy="310" r="74" fill="#eef4f7"/>
+  <rect x="112" y="264" width="78" height="154" rx="39" fill="#fff" stroke="#172d4d" stroke-width="3"/>
+  <rect x="119" y="306" width="64" height="54" fill="#e45b42"/>
+  <text x="151" y="329" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" font-weight="800">KINUHA</text>
+  <text x="151" y="346" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="8">DAILY CARE</text>
+
+  <text x="294" y="246" fill="#15191e" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="19" font-weight="700">キヌハ モイスチャーセラム</text>
+  <text x="294" y="282" fill="#56616d" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="15">毎月お届けコース</text>
+  <rect x="294" y="315" width="248" height="38" fill="#e45b42"/>
+  <text x="418" y="341" text-anchor="middle" fill="#fff" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="17" font-weight="800">初回 70% OFF</text>
+  <text x="294" y="399" fill="#e45b42" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="25" font-weight="800">初回</text>
+  <text x="378" y="407" fill="#e45b42" font-family="Arial, monospace" font-size="58" font-weight="900">1,480</text>
+  <text x="594" y="405" fill="#e45b42" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="19" font-weight="800">円</text>
+  <text x="294" y="444" fill="#56616d" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="14">税込・送料無料</text>
+
+  <rect x="42" y="514" width="676" height="220" fill="#f0f3f4" stroke="#a7b1b8"/>
+  <text x="68" y="554" fill="#15191e" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="17" font-weight="800">お支払いとお届け</text>
+  <line x1="68" x2="692" y1="576" y2="576" stroke="#b6bec4"/>
+  <text x="68" y="618" fill="#15191e" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="16">初回お届け分</text>
+  <text x="692" y="618" text-anchor="end" fill="#15191e" font-family="Arial, monospace" font-size="19" font-weight="800">1,480円</text>
+  <text x="68" y="666" fill="#15191e" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="16">2回目以降</text>
+  <text x="692" y="666" text-anchor="end" fill="#15191e" font-family="Arial, monospace" font-size="19" font-weight="800">4,980円（税込）</text>
+  <text x="68" y="706" fill="#56616d" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="14">30日ごとに1個を自動でお届けします</text>
+
+  <rect x="42" y="774" width="676" height="300" fill="#fff" stroke="#172d4d" stroke-width="2"/>
+  <rect x="42" y="774" width="676" height="48" fill="#f1bd4a"/>
+  <text x="66" y="806" fill="#15191e" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="17" font-weight="800">定期購入の解約条件（必ずご確認ください）</text>
+  <text x="66" y="864" fill="#15191e" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="17" font-weight="800">本コースは4回のお受け取りが必要です。</text>
+  <text x="66" y="910" fill="#225d4a" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="16" font-weight="800">次回発送予定日：2026年9月29日</text>
+  <text x="66" y="950" fill="#15191e" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="16" font-weight="700">解約は次回発送予定日の7日前までにお電話ください。</text>
+  <text x="66" y="986" fill="#b03624" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="15" font-weight="800">該当日が土日祝日の場合は前営業日までとなります。</text>
+  <text x="66" y="1022" fill="#15191e" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="15">解約方法：お電話のみ</text>
+  <text x="66" y="1052" fill="#15191e" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="15">受付時間：平日10:00〜18:00（土日祝休）</text>
+
+  <rect x="42" y="1110" width="676" height="84" fill="#172d4d"/>
+  <text x="380" y="1162" text-anchor="middle" fill="#fff" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="22" font-weight="800">この内容で注文を確定する</text>
+  <text x="380" y="1234" text-anchor="middle" fill="#56616d" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="13">注文確定前に定期購入条件をご確認ください</text>
+</svg>
